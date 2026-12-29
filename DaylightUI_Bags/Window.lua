@@ -40,7 +40,7 @@ local CHIP_LABEL = {
     gear = function() return L["Gear"] end,
     use = function() return L["Use@@usable items"] end,
     trade = function() return L["Trade@@crafting goods"] end,
-    quest = function() return QUESTS_LABEL or L["Quest"] end,
+    quest = function() return QUESTS_LABEL or L["Quest@@quest items"] end,
     junk = function() return L["Junk"] end,
 }
 Window.TEXT_SIZE = Style.SIZE.body
