@@ -38,8 +38,8 @@ Window.CHIPS = {
 local CHIP_LABEL = {
     all = function() return ALL or L["All"] end,
     gear = function() return L["Gear"] end,
-    use = function() return L["Use"] end,
-    trade = function() return L["Trade"] end,
+    use = function() return L["Use@@usable items"] end,
+    trade = function() return L["Trade@@crafting goods"] end,
     quest = function() return QUESTS_LABEL or L["Quest"] end,
     junk = function() return L["Junk"] end,
 }
@@ -747,7 +747,7 @@ function Window.PadSetup(f)
         { key = "B", follow = true, label = FRAME_ACTION_BACK or BACK or L["Back"],
           when = function() return type(CursorHasItem) == "function" and CursorHasItem() == true end,
           run = function() ClearCursor() end },
-        { key = "A", label = CONTEXT_ACTION_LABEL_CAST or L["Cast"],
+        { key = "A", label = CONTEXT_ACTION_LABEL_CAST or L["Cast@@action"],
           secure = function(b) return Window.PadTool(f, b) end },
     }
     f.padTabs = function() return padGroups(f) end

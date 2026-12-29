@@ -149,7 +149,7 @@ function Page.EntryLine(e)
     local text, where
     if e.kind == "sales" then text, where = string.format(L["Sold: %s"], item or "?"), L["Auction house"]
     elseif e.kind == "buys" then text, where = string.format(L["Bought: %s"], item or "?"), L["Auction house"]
-    elseif e.kind == "deposits" then text, where = L["Deposit"], L["Auction house"]
+    elseif e.kind == "deposits" then text, where = L["Deposit@@auction"], L["Auction house"]
     elseif e.kind == "players" then text, where = string.format(L["From %s"], e.who or "?"), L["Letter"]
     elseif e.kind == "postage" then text, where = e.who and string.format(L["Postage to %s"], e.who) or L["Postage"], L["Sent"]
     elseif e.kind == "sent" then text, where = e.who and string.format(L["Gold to %s"], e.who) or L["Gold you sent"], L["Sent"]

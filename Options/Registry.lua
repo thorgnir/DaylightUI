@@ -2658,7 +2658,7 @@ Options.RegisterPage({
               desc = "How health and power numbers are written on unit frames, extra texts and nameplates. "
                   .. "Percents stay as they are." },
             { type = "dropdown", key = "distance", label = "Distances",
-              values = { yards = "Yards", meters = "Meters" }, order = { "yards", "meters" },
+              values = { yards = "Yards", meters = "Meters@@distance" }, order = { "yards", "meters" },
               desc = "How far things are, in yards (the game's own unit) or meters: the quest marker and arrow, "
                   .. "the ranged bar, the nameplate view distance and spell ranges and descriptions in tooltips." },
         } },

@@ -1164,7 +1164,7 @@ local cdmPages = {
                     end
                     return string.format(L["You're on talent set %d. The buttons below work on its profile, %s."], inUse(), name)
                 end },
-              { type = "button", key = "cdm.new", label = "New cooldown layout", text = "New",
+              { type = "button", key = "cdm.new", label = "New cooldown layout", text = "New@@create",
                 desc = "An empty cooldown layout, used by the talent set you're in.",
                 disabled = cdmOff,
                 func = function()

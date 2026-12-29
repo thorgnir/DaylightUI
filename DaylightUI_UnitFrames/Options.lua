@@ -982,7 +982,7 @@ end
 -- direction, growUp and growLeft (Group.Corner), covering all eight ways.
 -- keyOf(field) is that setting's path, rowKey(field) the row's key as its page
 -- names it (a raid page maps it to its size), lines is what a line is called.
-local GROW_WAYS = { down = "Down", up = "Up", right = "Right", left = "Left" }
+local GROW_WAYS = { down = "Down", up = "Up", right = "Right@@move", left = "Left@@move" }
 local function growRows(keyOf, lines, gate, rowKey)
     rowKey = rowKey or keyOf
     local function read(f) return DaylightUI:Get("UnitFrames", keyOf(f)) end
@@ -1006,7 +1006,7 @@ local function growRows(keyOf, lines, gate, rowKey)
           desc = "Where the next line of frames goes once one is full.",
           choices = function()
               if across() then return { down = "Down", up = "Up" }, { "down", "up" } end
-              return { right = "Right", left = "Left" }, { "right", "left" }
+              return { right = "Right@@move", left = "Left@@move" }, { "right", "left" }
           end,
           get = function()
               if across() then return read("growUp") == true and "up" or "down" end
