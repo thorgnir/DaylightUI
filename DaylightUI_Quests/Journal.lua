@@ -961,8 +961,8 @@ function Journal.MenuKeys(q)
     if ns.Clicks.CanTurnMap() then add("map", L["Show on map"]) end
     add("track", q.watched and (UNTRACK_QUEST or L["Untrack"]) or (TRACK_QUEST or L["Track"]))
     local focused = call(api(C_SuperTrack, "GetSuperTrackedQuestID")) == q.id
-    add("focus", focused and (STOP_SUPER_TRACK_QUEST or L["Stop focusing"]) or (SUPER_TRACK_QUEST or L["Focus"]))
-    if Journal.CanShare(q) then add("share", SHARE_QUEST or L["Share"]) end
+    add("focus", focused and (STOP_SUPER_TRACK_QUEST or L["Stop focusing"]) or (SUPER_TRACK_QUEST or L["Focus@@quest"]))
+    if Journal.CanShare(q) then add("share", SHARE_QUEST or L["Share@@quest"]) end
     if Journal.CanAbandon(q) then add("abandon", ABANDON_QUEST or L["Abandon"]) end
     return keys, text
 end
@@ -1088,14 +1088,14 @@ function Journal.PaintFooter(q)
     local first = { text = L["Show on map"], primary = true, onClick = function() Journal.Map(q) end }
     if not ns.Clicks.CanTurnMap() then
         local focused = call(api(C_SuperTrack, "GetSuperTrackedQuestID")) == q.id
-        first = { text = focused and (STOP_SUPER_TRACK_QUEST or L["Stop focusing"]) or (SUPER_TRACK_QUEST or L["Focus"]),
+        first = { text = focused and (STOP_SUPER_TRACK_QUEST or L["Stop focusing"]) or (SUPER_TRACK_QUEST or L["Focus@@quest"]),
                   primary = true, onClick = function() Journal.Do("focus", q); Journal.PaintFooter(q) end }
     end
     f.quest.footer:Set({
         first,
         { text = q.watched and (UNTRACK_QUEST_ABBREV or L["Untrack"]) or (TRACK_QUEST_ABBREV or L["Track"]),
           onClick = function() Journal.Track(q) end },
-        { text = SHARE_QUEST_ABBREV or L["Share"], off = not Journal.CanShare(q), onClick = function() Journal.Share(q) end },
+        { text = SHARE_QUEST_ABBREV or L["Share@@quest"], off = not Journal.CanShare(q), onClick = function() Journal.Share(q) end },
         { text = asking and Journal.ASKING or (ABANDON_QUEST_ABBREV or L["Abandon"]),
           off = not Journal.CanAbandon(q) },
     })

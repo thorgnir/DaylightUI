@@ -179,8 +179,8 @@ Pages.STYLE_FOLLOWERS = { "player.style", "target.style", "focus.style", "party.
 -- handed to another addon is left out, and so is a look that can't show.
 -- quick = true: Quick setup asks it too.
 Pages.PARTS = {
-    { id = "layout", title = "Layout", questions = {
-        { id = "role", short = "Layout", role = true, draw = "screen",
+    { id = "layout", title = "Layout@@saved layout", questions = {
+        { id = "role", short = "Layout@@saved layout", role = true, draw = "screen",
           ask = "Which layout do you start from?",
           what = "This decides where everything sits on your screen. You can move any piece later." },
     } },

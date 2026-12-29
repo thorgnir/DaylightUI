@@ -649,7 +649,7 @@ UF.ICON_SPECS = {
     [253] = { 8, DUI.L["Beast Mastery"], "HUNTER" }, [254] = { 9, DUI.L["Marksmanship"], "HUNTER" }, [255] = { 10, DUI.L["Survival"], "HUNTER" },
     [62] = { 11, DUI.L["Arcane"], "MAGE" }, [63] = { 12, DUI.L["Fire"], "MAGE" }, [64] = { 13, DUI.L["Frost"], "MAGE" },
     [65] = { 17, DUI.L["Holy"], "PALADIN" }, [66] = { 18, DUI.L["Protection"], "PALADIN" }, [70] = { 19, DUI.L["Retribution"], "PALADIN" },
-    [256] = { 20, DUI.L["Discipline"], "PRIEST" }, [257] = { 21, DUI.L["Holy"], "PRIEST" }, [258] = { 22, DUI.L["Shadow"], "PRIEST" },
+    [256] = { 20, DUI.L["Discipline"], "PRIEST" }, [257] = { 21, DUI.L["Holy"], "PRIEST" }, [258] = { 22, DUI.L["Shadow@@specialization"], "PRIEST" },
     [259] = { 23, DUI.L["Assassination"], "ROGUE" }, [260] = { 24, DUI.L["Outlaw"], "ROGUE" }, [261] = { 25, DUI.L["Subtlety"], "ROGUE" },
     [262] = { 26, DUI.L["Elemental"], "SHAMAN" }, [263] = { 27, DUI.L["Enhancement"], "SHAMAN" }, [264] = { 28, DUI.L["Restoration"], "SHAMAN" },
     [265] = { 29, DUI.L["Affliction"], "WARLOCK" }, [266] = { 30, DUI.L["Demonology"], "WARLOCK" }, [267] = { 31, DUI.L["Destruction"], "WARLOCK" },

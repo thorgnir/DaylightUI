@@ -365,7 +365,7 @@ local function buildPage(id, cols, make, fill)
         BW.waits[id] = w
         local foot = DUI.Win.Parts.Footer(page)
         foot:Set({
-            { text = L["Report"], primary = true, onClick = function()
+            { text = L["Report@@send"], primary = true, onClick = function()
                 if BW.meter and BW.src then ns.Report.Toggle(BW.meter, nil, BW.src) end
             end },
             { text = CLOSE or L["Close"], onClick = function() BW.Close() end },

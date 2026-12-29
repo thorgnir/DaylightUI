@@ -575,7 +575,7 @@ local function panelRows()
     end
     return {
         { head = L["Group background"], show = always },
-        { show = always, item = chain("panel", { type = "toggle", label = "Show",
+        { show = always, item = chain("panel", { type = "toggle", label = "Show@@setting",
             desc = "A panel behind the whole group, so its spells sit on one strip." }) },
         { show = panelOn, item = chainColor("panelColor", { type = "color", alpha = true, label = "Color",
             desc = "Color and opacity of the panel behind the group." }) },
@@ -716,7 +716,7 @@ Card.ROWS = {
         { show = both(isIcon, hasBuff), item = spell("noDurationSwipe", { type = "toggle", label = "Hide while buff is up",
             desc = "No sweep counting the buff down while it's up. Its time stays." }) },
         { head = L["Cooldown numbers"], show = isIcon },
-        { show = isIcon, item = look("cdNumbers", { type = "toggle", label = "Show" }) },
+        { show = isIcon, item = look("cdNumbers", { type = "toggle", label = "Show@@setting" }) },
         { show = function(...) return isIcon(...) and lookOf("cdNumbers") ~= false end,
           item = look("cdSize", { type = "slider", label = "Size", min = 8, max = 24, step = 1 }) },
         { show = function(...) return isIcon(...) and lookOf("cdNumbers") ~= false end,
@@ -736,7 +736,7 @@ Card.ROWS = {
             values = { br = "Bottom right", tr = "Top right", tl = "Top left", center = "Middle", bottom = "Bottom" },
             order = { "br", "tr", "tl", "center", "bottom" } }) },
         { head = L["Keybind"], show = isIcon },
-        { show = isIcon, item = look("keyShown", { type = "toggle", label = "Show",
+        { show = isIcon, item = look("keyShown", { type = "toggle", label = "Show@@setting",
             desc = "The key that casts this spell, read from your action bars." }) },
         { show = function(...) return isIcon(...) and lookOf("keyShown") == true end,
           item = look("keySize", { type = "slider", label = "Size", min = 8, max = 20, step = 1 }) },
@@ -768,8 +768,8 @@ Card.ROWS = {
           item = spell("backColor", { type = "color", alpha = true, label = "Background color" }) },
         { show = function(...) return isBar(...) and opt("backMode") == "gradient" end,
           item = spell("backGradient", { type = "gradient", label = "Background" }) },
-        { head = L["Name"], show = isBar },
-        { show = isBar, item = spell("showName", { type = "toggle", label = "Show" }) },
+        { head = L["Name@@thing"], show = isBar },
+        { show = isBar, item = spell("showName", { type = "toggle", label = "Show@@setting" }) },
         { show = function(...) return isBar(...) and opt("showName") ~= false end,
           item = spell("nameAlign", { type = "dropdown", label = "Position",
             values = { left = "Left", center = "Center" }, order = { "left", "center" } }) },
@@ -779,7 +779,7 @@ Card.ROWS = {
         { show = function(...) return isBar(...) and opt("showName") ~= false end,
           item = look("nameColor", { type = "color", label = "Color" }) },
         { head = L["Time"], show = isBar },
-        { show = isBar, item = look("time", { type = "toggle", label = "Show" }) },
+        { show = isBar, item = look("time", { type = "toggle", label = "Show@@setting" }) },
         { show = function(...) return isBar(...) and lookOf("time") ~= false end,
           item = look("timeSize", { type = "slider", label = "Size", min = 8, max = 20, step = 1 }) },
         { show = function(...) return isBar(...) and lookOf("time") ~= false end,
@@ -846,7 +846,7 @@ Card.ROWS = {
         glowColorRows("readyGlow", "Glow color", function(...) return hasStates(...) and opt("readyGlow") == true end),
         { show = hasStates, item = soundRow("readySound", "Sound",
             "Plays once as the spell comes off cooldown, never on the global cooldown.") },
-        { head = L["On cooldown"], show = isCooldown },
+        { head = L["On cooldown@@condition"], show = isCooldown },
         { show = hasStates, item = spell("onCd", { type = "dropdown", label = "Visibility",
             values = { show = "Show", fade = "Fade", hide = "Hide" }, order = { "show", "fade", "hide" },
             desc = "Hide keeps its gap: the other spells don't move." }) },
@@ -1083,10 +1083,10 @@ local function buildPosition(f, inner)
         b:SetScript("OnClick", function() Ed().Nudge(dx, dy) end)
         return b
     end
-    box.left = nudge(L["Left"], -1, 0, 1)
+    box.left = nudge(L["Left@@move"], -1, 0, 1)
     box.up = nudge(L["Up"], 0, 1, 2)
     box.down = nudge(L["Down"], 0, -1, 3)
-    box.right = nudge(L["Right"], 1, 0, 4)
+    box.right = nudge(L["Right@@move"], 1, 0, 4)
 
     local function typed()
         local x, y = tonumber(box.x:GetText()), tonumber(box.y:GetText())

@@ -243,7 +243,7 @@ local function mageArmor(state, out)
     local store = h.charStore()
     local last = store and store.mageArmor
     local up, id = collectLines(state, Data.MAGE_ARMORS, last)
-    if id then spellEntry(out, "magearmor", id, L["Armor"]) end
+    if id then spellEntry(out, "magearmor", id, L["Armor@@spell"]) end
     if up and up ~= last and store then store.mageArmor = up end
 end
 
