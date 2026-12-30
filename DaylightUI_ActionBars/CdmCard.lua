@@ -585,7 +585,7 @@ local function panelRows()
         { show = panelOn, item = style },
         { show = panelBordered, item = thick },
         { show = panelOn, item = chain("panelCorners", { type = "dropdown", label = "Corners",
-            values = { round = "Rounded", square = "Square" }, order = { "round", "square" },
+            values = { round = "Rounded", square = "Square@@corners" }, order = { "round", "square" },
             desc = "Rounded follows the corner size on Look › Appearance." }) },
         { show = panelBordered, item = chain("panelShadow", { type = "toggle", label = "Shadow",
             desc = "A soft shadow round the panel." }) },
@@ -788,7 +788,7 @@ Card.ROWS = {
         { show = isBar, item = fx("fxStyle", { type = "dropdown", label = "Style", fallback = "none",
             choices = function()
                 local values, order = DUI.BarFx.Choices(false)
-                values.group = L["All bars"]
+                values.group = L["All bars@@cooldown bars"]
                 table.insert(order, 1, "group")
                 return values, order
             end,
@@ -798,7 +798,7 @@ Card.ROWS = {
         { show = fxOn, item = fx("fxStrength", { type = "slider", label = "Strength", min = 0.1, max = 1, step = 0.05, unit = "%",
             desc = "How strongly the animation shows over the bar's own fill." }) },
         { show = fxOn, item = fx("fxColors", { type = "dropdown", label = "Colors",
-            values = { group = "All bars", bar = "The bar's own", accent = "Accent color", class = "Class colors", custom = "Custom colors" },
+            values = { group = "All bars@@cooldown bars", bar = "The bar's own", accent = "Accent color", class = "Class colors", custom = "Custom colors" },
             order = { "group", "bar", "accent", "class", "custom" },
             desc = "The colors the animation moves: the bar's own, your accent, your class's pair, or two of your own." }) },
         { show = function(...) return fxOn(...) and fxOf("colors") == "custom" end,
@@ -839,7 +839,7 @@ Card.ROWS = {
         { show = canTrack, item = OWN_TRACK },
         { head = L["When ready"], show = hasStates },
         { show = hasStates, item = spell("onReady", { type = "dropdown", label = "Visibility",
-            values = { show = "Show", fade = "Fade", hide = "Hide" }, order = { "show", "fade", "hide" },
+            values = { show = "Show", fade = "Fade@@value", hide = "Hide" }, order = { "show", "fade", "hide" },
             desc = "Hide shows the spell only while it's on cooldown. It keeps its gap: the other spells don't move." }) },
         { show = hasStates, item = spell("readyGlow", { type = "toggle", label = "Glow",
             desc = "Glows while the spell is off cooldown." }) },
@@ -848,7 +848,7 @@ Card.ROWS = {
             "Plays once as the spell comes off cooldown, never on the global cooldown.") },
         { head = L["On cooldown@@condition"], show = isCooldown },
         { show = hasStates, item = spell("onCd", { type = "dropdown", label = "Visibility",
-            values = { show = "Show", fade = "Fade", hide = "Hide" }, order = { "show", "fade", "hide" },
+            values = { show = "Show", fade = "Fade@@value", hide = "Hide" }, order = { "show", "fade", "hide" },
             desc = "Hide keeps its gap: the other spells don't move." }) },
         { show = function(set, id, p)
               return isCooldown(set, id, p)
@@ -861,10 +861,10 @@ Card.ROWS = {
         -- Usable applies to cooldowns only; Buff only has nothing to be usable.
         { head = L["Usable"], show = isCooldown },
         { show = isCooldown, item = spell("onUnusable", { type = "dropdown", label = "Not usable",
-            values = { show = "Show", fade = "Fade", hide = "Hide" }, order = { "show", "fade", "hide" },
+            values = { show = "Show", fade = "Fade@@value", hide = "Hide" }, order = { "show", "fade", "hide" },
             desc = "While it's off cooldown but you can't cast it: Overpower before a dodge, Riposte before a parry, Execute on a healthy target. Show leaves it dimmed. Hide keeps its gap: the other spells don't move." }) },
         { show = isCooldown, item = spell("onShort", { type = "dropdown", label = "Short of power",
-            values = { show = "Show", fade = "Fade", hide = "Hide" }, order = { "show", "fade", "hide" },
+            values = { show = "Show", fade = "Fade@@value", hide = "Hide" }, order = { "show", "fade", "hide" },
             desc = "While it's off cooldown but you lack the energy, rage or mana for it: Kick shows only once you can afford it. Show tints it blue. Hide keeps its gap: the other spells don't move." }) },
         { show = isCooldown, item = spell("usableGlow", { type = "toggle", label = "Glow when usable",
             desc = "Glows while you can cast it and it's off cooldown: Revenge after a block, dodge or parry, Overpower after a dodge, Execute on a low target." }) },
