@@ -1390,7 +1390,7 @@ local function swingBarCard()
         pickDesc = "Which bar the rows below set.", disabled = off("swing.enabled"),
         choices = choices,
         copy = { label = "Copy from", desc = "Another swing bar whose look to copy onto the one picked in Settings for.",
-                 button = "Copy the bar", buttonDesc = "Replaces the picked bar's size, text and look with the one above's. Whether it's detached and where it sits stay.",
+                 button = "Copy the bar@@swing bar", buttonDesc = "Replaces the picked bar's size, text and look with the one above's. Whether it's detached and where it sits stay.",
                  fn = function(from, to)
                      for _, f in ipairs(SWING_BAR_FIELDS) do
                          local v = DaylightUI:Get("UnitFrames", "swing.bars." .. from .. "." .. f)
