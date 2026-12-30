@@ -182,7 +182,7 @@ Gradients.RegisterPalette("classcolor", { label = "Game class colors",
         local rgb = { r, g, b }
         return mix(rgb, BLACK, 0.55), mix(rgb, WHITE, 0.25)
     end })
-Gradients.RegisterPalette("soft", { label = "Soft",
+Gradients.RegisterPalette("soft", { label = "Soft@@palette",
     derive = function(_, def) return mix(def.lo, GREY, 0.3), mix(def.hi, WHITE, 0.35) end })
 
 -- The pair under the player's changes: the palette's, else the shipped one.

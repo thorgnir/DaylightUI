@@ -296,7 +296,7 @@ Pages.PARTS = {
               { id = "shown", label = "Always shown", sub = "Everything stays on screen.", set = {
                   { "ActionBars", "bars.main.fade.mode", "never" }, { "ActionBars", "bars.bar2.fade.mode", "never" },
                   { "UnitFrames", "player.fade.mode", "never" } } },
-              { id = "calm", label = "Calm", sub = "Bars and your frame fade after a fight.", set = {
+              { id = "calm", label = "Calm@@out of a fight", sub = "Bars and your frame fade after a fight.", set = {
                   { "ActionBars", "bars.main.fade.mode", "ooc" }, { "ActionBars", "bars.bar2.fade.mode", "ooc" },
                   { "UnitFrames", "player.fade.mode", "ooc" } } },
               { id = "float", label = "Only when something changes", sub = "Gone until a fight or a change.", set = {

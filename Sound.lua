@@ -300,7 +300,7 @@ function Sound.AlertChoices()
         add("head:" .. key, text)
         titles["head:" .. key] = true
     end
-    head("punchy", "Punchy")
+    head("punchy", "Punchy@@sounds")
     for _, s in ipairs(Sound.ALERT_PUNCHY) do add("file:" .. s[1], s[2]) end
     head("own", "Daylight UI")
     for _, s in ipairs(Sound.ALERT_OWN) do add("dui:" .. s[1], s[2]) end
