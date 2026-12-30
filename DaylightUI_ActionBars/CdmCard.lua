@@ -590,7 +590,7 @@ local function panelRows()
         { show = panelBordered, item = chain("panelShadow", { type = "toggle", label = "Shadow",
             desc = "A soft shadow round the panel." }) },
         { show = panelBordered, item = chain("panelBorderColor", { type = "dropdown", label = "Border color",
-            values = { shell = "Default@@border color", accent = "Accent color", class = "Class color", custom = "One color" },
+            values = { shell = "Default", accent = "Accent color", class = "Class color", custom = "One color" },
             order = { "shell", "accent", "class", "custom" }, desc = "The edge around the panel." }) },
         { show = function(set, id) return panelBordered(set, id) and Data.ChainValue(set, id, "panelBorderColor") == "custom" end,
           item = chainColor("panelBorderCustom", { type = "color", label = "Custom border color",
