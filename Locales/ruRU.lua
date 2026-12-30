@@ -5046,6 +5046,7 @@ L["Click to set this bar up."] = "Нажмите, чтобы настроить 
 L["Click to show this bar."] = "Нажмите, чтобы показать эту панель."
 L["Click to hide this bar."] = "Нажмите, чтобы скрыть эту панель."
 L["Shape"] = "Форма"
+L["Pull@@countdown"] = "До боя"
 L["Paging"] = "Смена страниц"
 L["Another action bar whose shape and fade to copy onto the picked one."] = "Другая панель команд, чью форму и затухание скопировать на выбранную."
 L["Button look"] = "Вид кнопок"
