@@ -559,7 +559,7 @@ local function panelRows()
         return math.max(1, math.min(12, math.floor(px + 0.5)))
     end
     -- A glow style brings its own size and strength, as on the options pages.
-    local glow = chain("panelGlow", { type = "dropdown", label = "Border glow",
+    local glow = chain("panelGlow", { type = "dropdown", label = "Border glow@@group background",
         values = { general = "Same as General", off = "Off", soft = "Soft@@glow", neon = "Neon" },
         order = { "general", "off", "soft", "neon" },
         desc = "Same as General follows Look › Appearance · Border glow, and Off keeps it plain. Soft or Neon gives the panel a glow of its own, with its own color, size and strength in the rows below." })
@@ -590,7 +590,7 @@ local function panelRows()
         { show = panelBordered, item = chain("panelShadow", { type = "toggle", label = "Shadow",
             desc = "A soft shadow round the panel." }) },
         { show = panelBordered, item = chain("panelBorderColor", { type = "dropdown", label = "Border color",
-            values = { shell = "Default", accent = "Accent color", class = "Class color", custom = "One color" },
+            values = { shell = "Default@@border color", accent = "Accent color", class = "Class color", custom = "One color" },
             order = { "shell", "accent", "class", "custom" }, desc = "The edge around the panel." }) },
         { show = function(set, id) return panelBordered(set, id) and Data.ChainValue(set, id, "panelBorderColor") == "custom" end,
           item = chainColor("panelBorderCustom", { type = "color", label = "Custom border color",
@@ -857,7 +857,7 @@ Card.ROWS = {
           item = spell("cdAlpha", { type = "slider", label = "Fade to", min = 0, max = 1, step = 0.05, unit = "%",
             desc = "How see-through a spell set to Fade gets." }) },
         { show = both(isIcon, isCooldown), item = spell("desat", { type = "dropdown", label = "Gray out",
-            values = { game = "Default", grey = "Gray", color = "Stay colored" }, order = { "game", "grey", "color" } }) },
+            values = { game = "Default@@as in the game", grey = "Gray", color = "Stay colored" }, order = { "game", "grey", "color" } }) },
         -- Usable applies to cooldowns only; Buff only has nothing to be usable.
         { head = L["Usable"], show = isCooldown },
         { show = isCooldown, item = spell("onUnusable", { type = "dropdown", label = "Not usable",
@@ -937,7 +937,7 @@ Card.ROWS = {
         { show = always, item = chain("target", { type = "toggle", label = "Only with a target" }) },
         { show = always, item = chain("mounted", { type = "toggle", label = "Hide while mounted" }) },
         { show = always, item = chain("where", { type = "dropdown", label = "Show in",
-            values = { any = "Everywhere", instance = "Instances", world = "Open world" },
+            values = { any = "Everywhere", instance = "Instances", world = "Open world@@where to show" },
             order = { "any", "instance", "world" },
             desc = "Instances are dungeons, raids and battlegrounds." }) },
         { head = hookTitle, show = hooked },
@@ -991,7 +991,7 @@ local function addStops(rows, after, prefix, read, write, shown)
         t[k] = v
         write(t)
     end
-    local new = { { show = shown, item = { type = "slider", key = prefix .. ".count", label = "Gradient colors",
+    local new = { { show = shown, item = { type = "slider", key = prefix .. ".count", label = "Gradient colors@@how many",
         min = 2, max = DUI.Style.CUSTOM_STOPS_MAX, step = 1, since = "2.2",
         desc = "How many colors the custom gradient runs through, left to right.",
         get = function() return cur().count end, set = function(v) put("count", v) end } } }
