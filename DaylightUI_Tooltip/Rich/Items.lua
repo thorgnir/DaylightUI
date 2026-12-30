@@ -624,7 +624,7 @@ function Items.Number(info)
     end
     local level = info.level and ns.RichPanel.Wants("tags.item.level") and tostring(math.floor(info.level + 0.5)) or nil
     if info.upgrade then return level, info.upgrade, info.upgradeColor or info.light or INK.LABEL end
-    if level then return level, L["Item level"], INK.LABEL end
+    if level then return level, L["Item level@@one item"], INK.LABEL end
 end
 
 -- The quiet line under the name: where it goes and what it is, then its

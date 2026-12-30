@@ -507,7 +507,7 @@ function Npc.Buttons()
         end
         local pending = Npc.RewardsPending()
         local off = pending or (needsChoice() and not S.choice)
-        local text = pending and (RETRIEVING_ITEM_INFO or L["Loading..."]) or off and L["Choose a reward"] or L["Complete"]
+        local text = pending and (RETRIEVING_ITEM_INFO or L["Loading..."]) or off and L["Choose a reward"] or L["Complete@@action"]
         S.pendingShown = pending
         if S.confirm and (d.cost or 0) > 0 and DUI.MoneyString then text = string.format(L["Pay %s"], DUI.MoneyString(d.cost)) end
         return { { text = text, primary = true, off = off, key = ok, onClick = Npc.Complete },
