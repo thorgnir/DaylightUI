@@ -937,7 +937,7 @@ Card.ROWS = {
         { show = always, item = chain("target", { type = "toggle", label = "Only with a target" }) },
         { show = always, item = chain("mounted", { type = "toggle", label = "Hide while mounted" }) },
         { show = always, item = chain("where", { type = "dropdown", label = "Show in",
-            values = { any = "Everywhere", instance = "Instances", world = "Open world@@where to show" },
+            values = { any = "Everywhere", instance = "Instances", world = "Open world" },
             order = { "any", "instance", "world" },
             desc = "Instances are dungeons, raids and battlegrounds." }) },
         { head = hookTitle, show = hooked },
