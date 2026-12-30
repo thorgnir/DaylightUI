@@ -387,8 +387,8 @@ local TARGET_COLS = {
 }
 local DEATH_COLS = {
     { id = "time", text = "When", width = 50, justify = "RIGHT" },
-    { id = "name", text = "What", fill = true },
-    { id = "amount", text = "Amount@@damage", width = 64, justify = "RIGHT" },
+    { id = "name", text = "What@@hit or heal", fill = true },
+    { id = "amount", text = "Amount@@hit or heal", width = 64, justify = "RIGHT" },
     { id = "hp", text = "Health", width = 96 },
     { id = "extra", text = "", width = 96, justify = "RIGHT" },
 }
