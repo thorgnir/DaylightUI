@@ -349,7 +349,7 @@ local function barItems(debuff)
           desc = debuff
               and "Which debuffs come first on the bar. Longest first starts with debuffs that never run out, then the longest timers."
               or "Which buffs come first within each category. Longest first starts with buffs that never run out, like forms and auras, then the longest timers." },
-        { type = "toggle", key = p .. "showBackground", label = "Bar background",
+        { type = "toggle", key = p .. "showBackground", label = "Bar background@@button bar",
           desc = "A framed panel behind the bar." },
     }
     for _, item in ipairs(DaylightUI.Options.LookRows(p .. "frameStyle",
@@ -475,7 +475,7 @@ local function switchMenu(label, desc, keys, values, isOn, flip, summary, hidden
         height = function() return 36 end }
 end
 
-local PLACES = { open_world = "Open world", dungeon = "Dungeons", raid = "Raids" }
+local PLACES = { open_world = "Open world", dungeon = "Dungeons@@where to show", raid = "Raids@@where to show" }
 local function whereRow(sectionKey, label)
     local path = R .. sectionKey .. ".where."
     local function keys() return { "open_world", "dungeon", "raid" } end
@@ -569,7 +569,7 @@ local function reminderLook()
     return {
         rSlider("size", "Missing buffs icon size", 20, 120, 1, "How big each icon in the row is.", { unit = "px" }),
         rDrop("shape", "Missing buffs icon shape",
-            { none = "Square", cropped = "Cropped", circle = "Circle", diamond = "Diamond", hexagon = "Hexagon",
+            { none = "Square@@shape", cropped = "Cropped", circle = "Circle", diamond = "Diamond", hexagon = "Hexagon",
               octagon = "Octagon", shield = "Shield" },
             { "none", "cropped", "circle", "diamond", "hexagon", "octagon", "shield" },
             "Cropped trims each icon's top and bottom so it's wider than tall. The other shapes are the action bars' button shapes."),
