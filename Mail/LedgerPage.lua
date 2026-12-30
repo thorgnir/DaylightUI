@@ -130,8 +130,8 @@ end
 
 local function rangeName(id, inSentence)
     if id == "session" then return inSentence and L["this session"] or L["This session"] end
-    if id == "week" then return L["7 days"] end
-    if id == "month" then return L["30 days"] end
+    if id == "week" then return inSentence and L["7 days@@over the last"] or L["7 days"] end
+    if id == "month" then return inSentence and L["30 days@@over the last"] or L["30 days"] end
     return inSentence and L["all time"] or L["All time"]
 end
 
