@@ -1255,7 +1255,7 @@ ns.OPTIONS = { pages = {
       groups = look, onShow = lookShown },
     { id = "menus", label = "Bag bar and menu", desc = "The bag buttons and the row of small buttons that open your windows.",
       groups = menus },
-    { id = "barlayout", label = "Bars",
+    { id = "barlayout", label = "Bars@@rows of buttons",
       desc = layoutDesc,
       groups = layoutGroups },
     -- Its fade stays one of the Action Bars card's parts on General's Fade page.
