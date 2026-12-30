@@ -1854,7 +1854,7 @@ local SETUP = { type = "button", label = "Setup guide", text = "Open",
         if DUI.Installer then DUI.Installer.Show() end
     end }
 
-local TOUR = { type = "button", since = "1.6.9", label = "Take the tour", text = "Start",
+local TOUR = { type = "button", since = "1.6.9", label = "Take the tour", text = "Start@@action",
     desc = "A one-minute walk past what Daylight UI adds: the damage meter, buff and bag groups, moving frames and these options.",
     func = function() if DUI.Tour then DUI.Tour.Start() end end }
 
@@ -2116,7 +2116,7 @@ function Options.GlowRows(prefix, kind, dis, collapse)
     local strength = { type = "slider", key = key("glowAlpha"), label = "Glow strength", min = 0.05, max = 1, step = 0.05, unit = "%",
         since = since, desc = "How bright the glow is at the border's edge.", disabled = gate(nil) }
     local style = { type = "dropdown", key = key("glow"), label = "Border glow", since = since, search = "halo neon",
-        values = { off = "Off", soft = "Soft", neon = "Neon" }, order = { "off", "soft", "neon" },
+        values = { off = "Off", soft = "Soft@@glow", neon = "Neon" }, order = { "off", "soft", "neon" },
         desc = (GLOW_WORDS[kind] or GLOW_WORDS.general) .. " Soft is the lit border with a tight light around it; Neon is brighter and wider. "
             .. "Picking a style sets Glow size and Glow strength to that style's own. Each part can pick its own under its Border glow.",
         disabled = dis,
@@ -2208,7 +2208,7 @@ function Options.GlowPartRows(prefix, kind, dis, hide, unit)
     local strength = { type = "slider", key = key("glowAlpha"), label = "Glow strength", min = 0.05, max = 1, step = 0.05, unit = "%",
         since = since, desc = "How bright the glow is at the border's edge.", disabled = dis, hidden = plain }
     local style = { type = "dropdown", key = key("glowPart"), label = "Border glow", since = since, search = "halo neon",
-        values = { general = "Same as General", off = "Off", soft = "Soft", neon = "Neon" },
+        values = { general = "Same as General", off = "Off", soft = "Soft@@glow", neon = "Neon" },
         order = { "general", "off", "soft", "neon" },
         desc = (GLOW_PART_WORDS[kind] or GLOW_PART_WORDS.section) .. " Same as General follows Look › Appearance · Border glow, and Off keeps it plain. "
             .. "Soft or Neon gives it a glow of its own, with its own color, size and strength in the rows below.",

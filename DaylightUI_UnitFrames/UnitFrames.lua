@@ -277,7 +277,7 @@ UF.RING_LIT_FILE = DUI.MEDIA .. "portrait-band-lit.png"
 -- (red band, sweep, pulse, arrival light) uses the same file, so each fits
 -- whichever ring is picked.
 UF.RING_WIDTHS = { thin = 0.85, normal = 0.772, thick = 0.68 }
-UF.RING_WIDTH_NAMES = { none = "None", hairline = "Hairline", thin = "Thin", normal = "Normal", thick = "Thick" }
+UF.RING_WIDTH_NAMES = { none = "None", hairline = "Hairline", thin = "Thin@@thickness", normal = "Normal", thick = "Thick@@thickness" }
 UF.RING_WIDTH_ORDER = { "none", "hairline", "thin", "normal", "thick" }
 -- Hairline and None have no art: the ring is a solid shape in the ring's color
 -- under the picture, one screen pixel of it showing round the edge (none for

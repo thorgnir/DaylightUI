@@ -560,7 +560,7 @@ local function panelRows()
     end
     -- A glow style brings its own size and strength, as on the options pages.
     local glow = chain("panelGlow", { type = "dropdown", label = "Border glow",
-        values = { general = "Same as General", off = "Off", soft = "Soft", neon = "Neon" },
+        values = { general = "Same as General", off = "Off", soft = "Soft@@glow", neon = "Neon" },
         order = { "general", "off", "soft", "neon" },
         desc = "Same as General follows Look › Appearance · Border glow, and Off keeps it plain. Soft or Neon gives the panel a glow of its own, with its own color, size and strength in the rows below." })
     local pickGlow = glow.set
