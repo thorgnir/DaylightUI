@@ -375,20 +375,20 @@ end
 
 local SPELL_COLS = {
     { id = "name", text = "Spell", fill = true, sort = true },
-    { id = "amount", text = "Amount", width = 64, justify = "RIGHT", sort = true },
+    { id = "amount", text = "Amount@@damage", width = 64, justify = "RIGHT", sort = true },
     { id = "rate", text = "Per second", width = 88, justify = "RIGHT", sort = true },
     { id = "share", text = "%", width = 40, justify = "RIGHT", sort = true },
     { id = "extra", text = "Overkill", width = 64, justify = "RIGHT", sort = true },
 }
 local TARGET_COLS = {
     { id = "name", text = "Name", fill = true, sort = true },
-    { id = "amount", text = "Amount", width = 70, justify = "RIGHT", sort = true },
+    { id = "amount", text = "Amount@@damage", width = 70, justify = "RIGHT", sort = true },
     { id = "share", text = "%", width = 44, justify = "RIGHT", sort = true },
 }
 local DEATH_COLS = {
     { id = "time", text = "When", width = 50, justify = "RIGHT" },
     { id = "name", text = "What", fill = true },
-    { id = "amount", text = "Amount", width = 64, justify = "RIGHT" },
+    { id = "amount", text = "Amount@@damage", width = 64, justify = "RIGHT" },
     { id = "hp", text = "Health", width = 96 },
     { id = "extra", text = "", width = 96, justify = "RIGHT" },
 }
