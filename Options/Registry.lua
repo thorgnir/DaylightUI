@@ -2141,7 +2141,7 @@ function Options.GlowRows(prefix, kind, dis, collapse)
         desc = "The right end of the glow, when Glow color is Two colors.",
         disabled = gate(function(get) return get(key("glowColor")) ~= "custom2" end) }
     local blend = { type = "dropdown", key = key("glowBlend"), label = "Glow blend", since = since,
-        values = { normal = "Normal", bright = "Bright" }, order = { "normal", "bright" },
+        values = { normal = "Normal@@blend", bright = "Bright" }, order = { "normal", "bright" },
         desc = "Normal lays the color over what's behind it, so it shows on any scene. Bright adds its light instead: stronger on dark scenes, faint on snow and sky.",
         disabled = gate(nil) }
     local lit = { type = "toggle", key = key("glowLit"), label = "Light the border", since = Options.GLOW_LIT_SINCE,
