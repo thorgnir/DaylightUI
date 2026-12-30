@@ -504,7 +504,7 @@ ns.OPTIONS = { pages = {
               desc = "How low the enemy's health has to be.",
               disabled = execOff },
             { type = "dropdown", key = "executeStyle", label = "Execute range style",
-              values = { band = "Band", line = "Line only", bar = "Whole bar", pulse = "Band, breathing", icon = "Spell icon" },
+              values = { band = "Band@@execute range", line = "Line only", bar = "Whole bar", pulse = "Band, breathing", icon = "Spell icon" },
               order = { "band", "line", "bar", "pulse", "icon" },
               desc = "Band: the bar's end up to the line lights up. Line only: just the line. Whole bar: the whole health bar lights up. Band, breathing: the band, gently pulsing. Spell icon: your finisher's icon shows by the bar, like the DoT skull.",
               disabled = execOff },
