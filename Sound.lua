@@ -281,7 +281,7 @@ Sound.ALERT_KIT_CHANNEL = "SFX" -- fallback, the channel kits are known to work 
 -- at full volume. From Forever's SoundKit tables (build 1.60.1.70790).
 Sound.ALERT_PUNCHY = { { 568016, "Proc" }, { 1489541, "Full charge" }, { 567458, "Alarm" }, { 567397, "Raid warning" },
                        { 567394, "Boss warning" }, { 567409, "Ready check" }, { 567416, "Ping" }, { 1489459, "Rank up" } }
-Sound.ALERT_OWN = { { "quest", "Chime" }, { "done", "Soft bell" }, { "apply", "Swell" }, { "snap", "Snap" } }
+Sound.ALERT_OWN = { { "quest", "Chime" }, { "done", "Soft bell" }, { "apply", "Swell" }, { "snap", "Snap@@sound" } }
 -- The game's sound categories, clearest for combat first. "Short" is left
 -- out: it names 26 kits this client doesn't have (no SoundKit row in build
 -- 1.60.1.70790, while every other category has all of them), and those
