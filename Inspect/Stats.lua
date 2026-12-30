@@ -318,7 +318,7 @@ function Stats.Convert(r, unit, all)
         if n <= 0 then return end
         t[key] = (t[key] or 0) + n
         r.from[key] = r.from[key] or {}
-        table.insert(r.from[key], 1, { name = string.format(L["From %s"], Stats.Label(stat)), n = n })
+        table.insert(r.from[key], 1, { name = string.format(L["From %s@@stat"], Stats.Label(stat)), n = n })
     end
     local S, A, ST, I = "ITEM_MOD_STRENGTH_SHORT", "ITEM_MOD_AGILITY_SHORT", "ITEM_MOD_STAMINA_SHORT", "ITEM_MOD_INTELLECT_SHORT"
     add("ITEM_MOD_ATTACK_POWER_SHORT", str * c.ap, S)

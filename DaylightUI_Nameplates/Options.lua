@@ -515,7 +515,7 @@ ns.OPTIONS = { pages = {
               desc = "The color the execute range lights up in.",
               disabled = function(get) return execOff(get) or get("executeAccent") == true end },
             { type = "dropdown", key = "executeTexture", label = "Execute range texture",
-              values = { flat = "Flat", bar = "Bar texture", fade = "Fade in", stripes = "Stripes", neon = "Neon" },
+              values = { flat = "Flat@@texture", bar = "Bar texture", fade = "Fade in", stripes = "Stripes", neon = "Neon" },
               order = { "flat", "fade", "stripes", "neon", "bar" },
               desc = "Flat: one even color. Fade in: faint at the bar's end, full at the line. Stripes: bold warning stripes. Neon: a glowing tube. Bar texture: any bar texture, picked below.",
               disabled = function(get) return execOff(get) or noBand(get) end },

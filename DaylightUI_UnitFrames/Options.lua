@@ -117,7 +117,7 @@ end
 -- The shield texture picks (Look page): stripes, plain, then every shared
 -- bar texture. The overshield's list starts with "Same as shields".
 local function shieldTextures(withShield)
-    local values, order = { stripes = "Stripes", plain = "Plain" }, { "stripes", "plain" }
+    local values, order = { stripes = "Stripes", plain = "Plain@@texture" }, { "stripes", "plain" }
     if withShield then
         values.shield = "Same as shields"
         table.insert(order, 1, "shield")
