@@ -395,7 +395,7 @@ end
 local function procOnly(_, _, p) return ns.CdmEffects.ProcOnly(p) end
 local function hasStates(...) return isCooldown(...) and not procOnly(...) end
 local OWN_TRACK = { type = "dropdown", key = "cdm.card.ownTrack", label = "What it shows",
-    values = { both = "Both", cooldown = "Cooldown", aura = "Buff only", proc = "Proc only" }, order = { "both", "cooldown", "aura", "proc" },
+    values = { both = "Both@@cooldown and buff", cooldown = "Cooldown", aura = "Buff only", proc = "Proc only" }, order = { "both", "cooldown", "aura", "proc" },
     desc = "Both keeps it in its spot: the buff's time while it's up, then the cooldown. Buff only shows it just while the buff is up. Proc only shows it just while the game lights the spell up for a proc.",
     get = function()
         local set, id = picked()
@@ -438,7 +438,7 @@ end
 local function trackChoices()
     local _, id = picked()
     local e = id and ns.CdmOwn.Entry(id)
-    local values, order = { both = "Both", cooldown = "Cooldown", buff = "Buff only" }, { "both", "cooldown", "buff" }
+    local values, order = { both = "Both@@cooldown and buff", cooldown = "Cooldown", buff = "Buff only" }, { "both", "cooldown", "buff" }
     if e and not e.aura then values.proc = "Proc only"; order[4] = "proc" end
     return values, order
 end
@@ -830,7 +830,7 @@ Card.ROWS = {
     },
     show = {
         { show = gameSpell, item = track({ type = "dropdown", label = "What it shows",
-            values = { both = "Both", cooldown = "Cooldown", buff = "Buff only", proc = "Proc only" },
+            values = { both = "Both@@cooldown and buff", cooldown = "Cooldown", buff = "Buff only", proc = "Proc only" },
             order = { "both", "cooldown", "buff", "proc" },
             choices = trackChoices,
             desc = "Both keeps it in its spot: the buff's time while it's up, then the cooldown. Buff only shows it just while the buff is up. Proc only shows it just while the game lights the spell up for a proc." }) },
