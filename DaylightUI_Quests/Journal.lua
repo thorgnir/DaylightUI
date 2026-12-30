@@ -1085,7 +1085,7 @@ function Journal.PaintFooter(q)
     local ab = f.quest.footer.buttons[4]
     local asking = ab and ab.armed
     -- A controller can't turn the map from here, so the quest arrow takes that spot.
-    local first = { text = L["Show on map"], primary = true, onClick = function() Journal.Map(q) end }
+    local first = { text = L["Show on map@@short"], primary = true, onClick = function() Journal.Map(q) end }
     if not ns.Clicks.CanTurnMap() then
         local focused = call(api(C_SuperTrack, "GetSuperTrackedQuestID")) == q.id
         first = { text = focused and (STOP_SUPER_TRACK_QUEST or L["Stop focusing"]) or (SUPER_TRACK_QUEST or L["Focus@@quest"]),

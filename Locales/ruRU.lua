@@ -5679,6 +5679,8 @@ L["The fill of the health bar under a unit's tooltip. General uses the bar textu
 L["The fill of the pets' health bars. General uses the bar texture on Look › Appearance."] = "Заливка полос здоровья питомцев. «Общее» берет текстуру полос из Оформление › Внешний вид."
 L["The fill of the pets' power bars. General uses the bar texture on Look › Appearance."] = "Заливка полос ресурса питомцев. «Общее» берет текстуру полос из Оформление › Внешний вид."
 L["The fill of the progress bars in the tracker and the pop-up. General uses the bar texture on Look › Appearance."] = "Заливка полос прогресса в трекере и во всплывающем окне. «Общий» использует текстуру полос из Вид › Внешность."
+L["Show on map@@short"] = "На карту"
+L["Complete@@action"] = "Завершить"
 L["The fill of the raid tiles' health bars. General uses the bar texture on Look › Appearance."] = "Заливка полос здоровья плиток рейда. «Общее» берет текстуру полос из Оформление › Внешний вид."
 L["The fill of the raid tiles' power bars. General uses the bar texture on Look › Appearance."] = "Заливка полос ресурса плиток рейда. «Общее» берет текстуру полос из Оформление › Внешний вид."
 L["The fill of the swing timer. General uses the bar texture on Look › Appearance."] = "Заливка таймера ударов. «Общее» берет текстуру полос из Оформление › Внешний вид."

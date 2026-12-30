@@ -109,7 +109,7 @@ Design.SAMPLES.item = function(p)
     Panel.Header(p, { icon = item.icon, iconSize = Items.ICON, iconEdge = c, title = L[item.name], titleColor = c,
         tagGap = Items.TAG_GAP, wash = c, facts = {
             { INVTYPE_ROBE or L["Chest"] }, { L["Cloth"], Items.ARMOR_COLORS[1] } },
-        number = tostring(item.level), cap = L["Item level"] })
+        number = tostring(item.level), cap = L["Item level@@one item"] })
     Panel.Gap(p, Items.AFTER_HEADER)
     local function stat(n, word)
         local sc = Tip.StatColor(word) or pop()
